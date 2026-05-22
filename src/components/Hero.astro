@@ -1,0 +1,41 @@
+---
+const bgImage =
+  "https://lh3.googleusercontent.com/aida-public/AB6AXuAdMeh0cGY4j0OFlv4yrAMvN2xr0iyJBGAe-SEu6tNu9cdH7pdES33LZsiRi7vbYA2PK4y2_0fQVXVzi9aPhlVFpAtTDzreKiK1KztdJt0mqIyWU06esIaTEyB4bbayUYPtgIPVmc6W7Lgk9m0D31x-k2WlO7ZnTlSYlyelGgk57RMLZFjz7KjEX_oHAn7YsqUslXQmMxzmp-ZIXNCKxTsqfbVwwhLW7Ld2Acp1FJKz7DUTpewjZFZfW1821dIY58XIeDd4GzLlpA";
+---
+
+<section
+  class="relative min-h-[90vh] flex items-center justify-center text-center text-white p-4 overflow-hidden"
+>
+  <div
+    class="absolute inset-0 bg-background-dark bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(138,43,226,0.3),rgba(255,255,255,0))]"
+  >
+  </div>
+  <div
+    class="absolute inset-0 opacity-20 bg-cover bg-center"
+    style={`background-image: url('${bgImage}');`}
+  >
+  </div>
+  <div class="max-w-5xl mx-auto flex flex-col items-center gap-6 z-10">
+    <div
+      class="w-48 h-48 md:w-64 md:h-64 rounded-full flex items-center justify-center bg-primary/10 border-2 border-secondary animate-pulse-glow mb-8 animate-subtle-float"
+    >
+      <span class="material-symbols-outlined text-secondary text-8xl! md:text-9xl!"
+        >auto_awesome</span
+      >
+    </div>
+    <h1
+      class="text-5xl md:text-7xl font-black font-display tracking-tighter uppercase text-shadow"
+    >
+      CÓDIGO <span class="text-secondary">CREATIVO</span>
+    </h1>
+    <p class="text-lg md:text-xl font-light max-w-3xl text-text-dark">
+      Transformamos ideas en realidades digitales disruptivas. Webs, apps y
+      sistemas que redefinen los límites.
+    </p>
+    <button
+      class="flex min-w-21 max-w-120 cursor-pointer items-center justify-center overflow-hidden rounded-md h-12 px-8 bg-secondary text-background-dark text-base font-bold shadow-lg shadow-secondary/30 hover:bg-secondary/90 transition-all hover:scale-105 transform"
+    >
+      <span class="truncate font-display">Inicia Tu Proyecto</span>
+    </button>
+  </div>
+</section>

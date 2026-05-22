@@ -1,0 +1,35 @@
+---
+import TestimonialCard from "./TestimonialCard.astro";
+
+const testimonials = [
+  {
+    name: "Sophia Carter",
+    role: "CEO, Fashion Forward",
+    avatar:
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuD92IZuqL-M3huh_RzwKqKn2jL3ycuWexVbiTNJLbyCBzaaDPl_n9Sp85N1pfcf_oXo0CzZusLUX04SchP4YtkKKOroqoDcQQugI40aCZm8KlN5N566WYfQXjfSImAGNW0zk2laNWDXJhpKi-HS_D_zakHAzit_hpNBsq39y_ZUzndKtdkEhnnUlupJTjzQWt19spa8QIbqsDfMoYe4_PLXoN0GnpIS2LGLTZwcS03CGv-jaJRITBAOSEKIVVgc3seCNPf9Lp-wCg",
+    quote:
+      '"El equipo de Cygnus no solo entregó un sitio web, crearon una obra de arte digital. Su enfoque disruptivo ha sido clave para nuestro éxito."',
+  },
+  {
+    name: "Ethan Bennett",
+    role: "Founder, FitFlow",
+    avatar:
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCUcKff1cc9CAbHAV_Oiy9jE1JB4Et6UkpDRWgqZ1HUkiMiaWXRmMcPeByBCjr8zrf1hwUnTEqNgoWzMDKIyl55HoBfbFkN5rkLOqu8i9wYFPpEo044FcmTvpWfyJ77rPAXi0wRYNZRbxzjsyzpZnlC7cvhz2SsY02jK30UcMnUcKQXt8z5fVRqrCSjhz07EAaz7Gron_p14MF64n7aunO7FgdTJinSjUJmcXWPwSDM-p5Z1oUEBjlA21ICsE3dF2oPYZAkhqNJOg",
+    quote:
+      '"La app que desarrollaron superó todas nuestras expectativas. Es intuitiva, potente y visualmente espectacular. ¡Un cambio de juego para nosotros!"',
+  },
+];
+---
+
+<section class="py-24 px-4 md:px-10 bg-background-light" id="testimonials">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold font-display tracking-tight uppercase">
+        Opiniones de <span class="text-secondary">Clientes</span>
+      </h2>
+    </div>
+    <div class="space-y-12">
+      {testimonials.map((t) => <TestimonialCard {...t} />)}
+    </div>
+  </div>
+</section>

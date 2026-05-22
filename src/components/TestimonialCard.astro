@@ -1,0 +1,27 @@
+---
+interface Props {
+  name: string;
+  role: string;
+  avatar: string;
+  quote: string;
+}
+
+const { name, role, avatar, quote } = Astro.props;
+---
+
+<div
+  class="bg-background-dark p-8 rounded-xl shadow-lg border border-primary/30 transform transition-transform hover:scale-105"
+>
+  <div class="flex items-center gap-4 mb-4">
+    <img
+      alt={name}
+      class="w-14 h-14 rounded-full object-cover border-2 border-secondary"
+      src={avatar}
+    />
+    <div>
+      <p class="font-semibold text-white text-lg font-display">{name}</p>
+      <p class="text-primary text-sm">{role}</p>
+    </div>
+  </div>
+  <p class="text-text-dark italic font-body">{quote}</p>
+</div>

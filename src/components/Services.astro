@@ -1,0 +1,58 @@
+---
+import ServiceCard from "./ServiceCard.astro";
+
+const services = [
+  {
+    icon: "dvr",
+    title: "Desarrollo Web",
+    description:
+      "Experiencias inmersivas y sitios web ultra-rápidos que capturan la atención y convierten visitantes.",
+    depth: 50,
+  },
+  {
+    icon: "important_devices",
+    title: "Desarrollo de Apps",
+    description:
+      "Aplicaciones móviles intuitivas y potentes que conectan con tus usuarios a un nuevo nivel.",
+    depth: 100,
+  },
+  {
+    icon: "memory",
+    title: "Sistemas a Medida",
+    description:
+      "Soluciones de software personalizadas que automatizan procesos y potencian el crecimiento de tu negocio.",
+    depth: 50,
+  },
+];
+---
+
+<section
+  class="py-24 px-4 md:px-10 bg-background-light relative overflow-hidden"
+  id="services"
+>
+  <div
+    class="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-150 h-150 bg-primary/10 rounded-full blur-3xl"
+  >
+  </div>
+  <div
+    class="absolute bottom-0 right-0 translate-x-1/2 translate-y-1/2 w-150 h-150 bg-secondary/10 rounded-full blur-3xl"
+  >
+  </div>
+  <div class="max-w-7xl mx-auto relative z-10">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold font-display tracking-tight uppercase">
+        Soluciones <span class="text-secondary">Integrales</span>
+      </h2>
+      <p class="mt-4 text-lg text-text-dark max-w-3xl mx-auto">
+        Nuestros servicios están diseñados para el impacto, fusionando diseño y
+        tecnología de vanguardia.
+      </p>
+    </div>
+    <div
+      class="grid grid-cols-1 lg:grid-cols-3 gap-12"
+      style="transform-style: preserve-3d; perspective: 2000px"
+    >
+      {services.map((service) => <ServiceCard {...service} />)}
+    </div>
+  </div>
+</section>

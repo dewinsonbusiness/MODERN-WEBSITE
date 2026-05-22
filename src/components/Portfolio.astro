@@ -1,0 +1,49 @@
+---
+import PortfolioCard from "./PortfolioCard.astro";
+
+const projects = [
+  {
+    title: "Fashion Forward",
+    description:
+      "Web e-commerce con un diseño vanguardista y animaciones fluidas.",
+    image:
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuC2eqsoy71ORhVhVMb1oLXchk2ZqP-v_ItI5gRFIhv-qG2FRW7omHmv7lMVjVU_xXSY2fcNFtLBCsXeml3u57H6jfgVp38dPRkQ7IYj8jqIaNsrx3AVDzLNp456s_PQhq1FZAwI-dMZhbeVir9j9YqWEcBqr5o2EiOvvGOqlQqpE8ucYH42SczDzV_k9705YyxmFdsK1AutoVsXaCpQ8T3Yy2Q86uu6A3L8WZrDPDtCVf24qyfCLAMpeJNB4u86xUhFKXmM4vK2aA",
+    colSpan: "lg:col-span-3",
+  },
+  {
+    title: "FitFlow App",
+    description: "App de fitness con gamificación y seguimiento en tiempo real.",
+    image:
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCedbUa2MczuTEvhbTzxDKNkUrVXjM_tnXqNNAHL-FJHkXE9FlQIC6QhLuzvdIrsHTxKmFu6c6hlNSaMLR6tQ3XAUJ-MZovnH_JppVj-fW10ft0nPvPF_OEUkMghjAgYOwfqokFTTUmE_CVJPHfEsoW1BD-pc_SPfeYUpaY1tP7JGbmqCP-AbOu4R5s70jTgVcFp6V6xTqrCg_KNHYX-DIb-WDbEbosZ_7th7x--taJaXIV7YUNYk7-BNp7Egz15KiMJr87ivCqOQ",
+    colSpan: "lg:col-span-2",
+  },
+  {
+    title: "CRM Innovate",
+    description: "Sistema CRM con IA para optimización de ventas.",
+    image:
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuCDmRg3SXWnyEirQIhncvjmIyumSM98Ta5W1OOWAfWRP8bApi1m5OZwT14jRUKtrAoQTvW8ytnV4TV3KGf21wxKzf9a5dg4TM6poW5tHRUloHjiUzTFFLIYUQw0-iql0nL67vyGMuGhSbKnLYj0lJ8oFQ_FILMYgCcnN7FAkhNDo_rSLf4RyIkq_OpQYPwQDmYmDQFqGYroi4jJ6ocUm8NvUlAGQnf44GpawZUCCCmosBzD2IKcLoYNZqSDeEM9P9dSyA_svGklRw",
+    colSpan: "lg:col-span-2",
+  },
+  {
+    title: "TechHub Portal",
+    description:
+      "Plataforma de e-learning interactiva para desarrolladores.",
+    image:
+      "https://lh3.googleusercontent.com/aida-public/AB6AXuAdMeh0cGY4j0OFlv4yrAMvN2xr0iyJBGAe-SEu6tNu9cdH7pdES33LZsiRi7vbYA2PK4y2_0fQVXVzi9aPhlVFpAtTDzreKiK1KztdJt0mqIyWU06esIaTEyB4bbayUYPtgIPVmc6W7Lgk9m0D31x-k2WlO7ZnTlSYlyelGgk57RMLZFjz7KjEX_oHAn7YsqUslXQmMxzmp-ZIXNCKxTsqfbVwwhLW7Ld2Acp1FJKz7DUTpewjZFZfW1821dIY58XIeDd4GzLlpA",
+    colSpan: "lg:col-span-3",
+  },
+];
+---
+
+<section class="py-24 px-4 md:px-10 bg-background-dark" id="portfolio">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold font-display tracking-tight uppercase">
+        Portafolio <span class="text-primary">Estelar</span>
+      </h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+      {projects.map((project) => <PortfolioCard {...project} />)}
+    </div>
+  </div>
+</section>

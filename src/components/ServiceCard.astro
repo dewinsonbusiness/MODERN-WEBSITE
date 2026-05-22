@@ -1,0 +1,22 @@
+---
+interface Props {
+  icon: string;
+  title: string;
+  description: string;
+  /** Profundidad en px para el efecto 3D (translateZ) */
+  depth?: number;
+}
+
+const { icon, title, description, depth = 50 } = Astro.props;
+---
+
+<div
+  class="bg-background-dark/50 p-8 rounded-xl backdrop-blur-sm border border-primary/30 transition-transform duration-500 hover:border-secondary hover:-translate-y-4 hover:rotate-x-6"
+  style={`transform: translateZ(${depth}px)`}
+>
+  <div class="text-secondary mb-4">
+    <span class="material-symbols-outlined" style="font-size: 48px">{icon}</span>
+  </div>
+  <h3 class="text-2xl font-bold font-display mb-2">{title}</h3>
+  <p class="text-text-dark font-body">{description}</p>
+</div>
