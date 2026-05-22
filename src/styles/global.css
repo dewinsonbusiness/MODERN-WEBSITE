@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+/* Habilita la variante `dark:` por clase (como darkMode: "class") */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #8a2be2;
+  --color-secondary: #00f5d4;
+  --color-background-light: #10101a;
+  --color-background-dark: #0a0a10;
+  --color-text-light: #e0e0e0;
+  --color-text-dark: #cccccc;
+
+  --font-display: "Orbitron", sans-serif;
+  --font-body: "Roboto", sans-serif;
+
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background-dark);
+    color: var(--color-text-light);
+    font-family: var(--font-body);
+  }
+}
+
+/* ---- Animaciones ---- */
+@keyframes subtle-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-subtle-float {
+  animation: subtle-float 6s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 10px 0px var(--color-secondary);
+  }
+  50% {
+    box-shadow: 0 0 25px 5px var(--color-secondary);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* ---- Tarjetas 3D ---- */
+.perspective-container {
+  perspective: 1000px;
+}
+
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.perspective-container:hover .card-3d {
+  transform: rotateY(10deg) rotateX(5deg);
+}
+
+/* ---- Iconos Material Symbols ---- */
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+}
+
+.text-shadow {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
